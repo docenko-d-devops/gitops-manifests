@@ -1,1 +1,1 @@
-"# gitops-manifests" 
+# gitops-manifests
