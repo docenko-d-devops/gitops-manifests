@@ -2,5 +2,5 @@ organization=docenko-d-devops
 projectKey=docenko-d-devops_gitops-manifests
 serverUrl=https://sonarcloud.io
 dashboardUrl=https://sonarcloud.io/dashboard?id=docenko-d-devops_gitops-manifests&branch=main
-ceTaskId=AaJSmp4_dBDfRs7JR8yQ
-ceTaskUrl=https://sonarcloud.io/api/ce/task?id=AaJSmp4_dBDfRs7JR8yQ
+ceTaskId=AaJSxYZdfaEovwZWd5hS
+ceTaskUrl=https://sonarcloud.io/api/ce/task?id=AaJSxYZdfaEovwZWd5hS
